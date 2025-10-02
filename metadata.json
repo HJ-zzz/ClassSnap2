@@ -1,0 +1,7 @@
+{
+  "name": "ClassSnap",
+  "description": "A comprehensive, web-based attendance management system. Features include AI-powered attendance capture via facial recognition, a student database management system, and attendance statistics visualization with pie charts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
